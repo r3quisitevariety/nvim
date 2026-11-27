@@ -39,6 +39,8 @@ return {
 
   --stylua: ignore start
 	keys = {
+    { "<leader>fb", function() Snacks.picker.buffers() end, desc = "Buffers" },
+    { "<leader>fh", function() Snacks.picker.help() end, desc = "Help Pages" },
 		-- replaced telescopes implementation with snacks cuz its better
 		{"<leader>ff", function() Snacks.picker.files() end, desc = "Find files",},
 		{"<leader>fg", function() Snacks.picker.grep() end, desc = "Live grep (ripgrep)",},
