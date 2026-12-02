@@ -6,8 +6,6 @@ vim.lsp.enable("gopls")
 vim.lsp.enable("typst")
 --vim.lsp.enable("harper")
 
--- lsp config --
-
 vim.lsp.config("luals", {
 	-- lua example is purposefully comment heavy for the sake of reference
 	-- Command and arguments to start the server.
@@ -17,25 +15,21 @@ vim.lsp.config("luals", {
 	-- root markers are important so the lsp is everywhere
 	root_markers = { { ".luarc.json", ".luarc.jsonc" }, ".git" },
 })
-
 vim.lsp.config("rust", {
 	cmd = { "rust-analyzer" }, -- from rustup
 	filetypes = { "rust" },
 	root_markers = { "Cargo.toml" },
 })
-
 vim.lsp.config("tsserver", {
 	cmd = { "typescript-language-server", "--stdio" },
 	filetypes = { "typescript", "typescriptreact", "javascript", "javascriptreact" },
 	root_markers = { "package.json", "tsconfig.json", ".git" },
 })
-
 vim.lsp.config("typst", {
 	cmd = { "tinymist" },
 	filetypes = { "typst" },
 	root_markers = { ".git" },
 })
-
 vim.lsp.config("nix", {
 	cmd = { "nixd" },
 	filetypes = { "nix" },
@@ -51,12 +45,10 @@ vim.lsp.config("nix", {
 		},
 	},
 })
-
 vim.lsp.config["harper"] = {
 	cmd = { "harper-ls", "--stdio" },
 	filetypes = { "markdown", "text", "tex", "typst" },
 }
-
 vim.lsp.config("gopls", {
 	cmd = { "gopls" },
 	filetypes = { "go", "gomod", "gowork", "gotmpl" },
